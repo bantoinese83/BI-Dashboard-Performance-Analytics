@@ -1,0 +1,23 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": ["app/**/*.{ts,tsx}", "scripts/**/*.ts", "next.config.js"],
+  "project": [
+    "app/**/*.{ts,tsx}",
+    "components/**/*.{ts,tsx}",
+    "lib/**/*.{ts,tsx}",
+    "scripts/**/*.ts"
+  ],
+  "ignore": ["**/*.d.ts", "next-env.d.ts"],
+  "ignoreDependencies": [
+    "eslint",
+    "eslint-config-next",
+    "@types/node",
+    "@types/react",
+    "@types/react-dom"
+  ],
+  "ignoreExportsUsedInFile": true,
+  "next": {
+    "entry": ["app/**/*.{ts,tsx}"],
+    "project": ["app/**/*.{ts,tsx}", "components/**/*.{ts,tsx}", "lib/**/*.{ts,tsx}"]
+  }
+}
